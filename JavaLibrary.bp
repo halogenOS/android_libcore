@@ -132,6 +132,7 @@ gensrcs {
         "ojluni/src/main/java/java/nio/file/Path.java",
     ],
     output_extension: "java",
+    reads_other_srcs: false,
 }
 
 filegroup {
